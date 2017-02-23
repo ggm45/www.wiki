@@ -1,1 +1,1 @@
-<http://google.com/>
+<google.com>
